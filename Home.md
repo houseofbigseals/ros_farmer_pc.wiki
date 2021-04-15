@@ -11,7 +11,7 @@ return 0;
 this is the test wiki page  
 this is the test wiki page  
 
-![test image of cat](https://www.google.com/url?sa=i&url=https%3A%2F%2Ficatcare.org%2Favoid-heartache-with-the-kitten-checklist%2F&psig=AOvVaw2hbicMJfdwPHbsAEdh5lGy&ust=1618567863471000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPC9wKaBgPACFQAAAAAdAAAAABAD)
+![test image of cat](https://icatcare.org/app/uploads/2019/09/The-Kitten-Checklist-1.png)
 
 ```
 import numpy as np
